@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -326240,7 +326240,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "90",
-          "text": "If the Defending Pokémon is not Asleep, this attack does nothing."
+          "text": "If the Defending Pok��mon is not Asleep, this attack does nothing."
         }
       ],
       "weaknesses": [
@@ -340381,7 +340381,7 @@
     {
       "id": "bw3-75",
       "name": "Pawniard",
-      "supertype": "Pokémon",
+      "supertype": "Pok��mon",
       "subtypes": [
         "Basic"
       ],
@@ -423665,7 +423665,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
         },
         {
           "name": "Tailspin Piledriver",
@@ -468198,7 +468198,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Flip a coin. If heads, your opponent's Active Pok��mon is now Paralyzed."
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
         }
       ],
       "weaknesses": [
@@ -1147390,7 +1147390,7 @@
       "weaknesses": [
         {
           "type": "Lightning",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-28T15:18:15.664Z",
+  "lastUpdated": "2026-11-29T15:20:58.818Z",
   "totalSets": 177,
   "totalCards": 20776
 }
