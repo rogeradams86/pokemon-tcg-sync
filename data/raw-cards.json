@@ -326240,7 +326240,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "90",
-          "text": "If the Defending Pok��mon is not Asleep, this attack does nothing."
+          "text": "If the Defending Pokémon is not Asleep, this attack does nothing."
         }
       ],
       "weaknesses": [
@@ -423665,7 +423665,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
         },
         {
           "name": "Tailspin Piledriver",
@@ -739296,7 +739296,7 @@
           ],
           "convertedEnergyCost": 3,
           "damage": "",
-          "text": "Discard all Energy from this Pokémon, and this attack does 160 damage to 1 of your opponent's Pokémon V or Pokémon-GX. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+          "text": "Discard all Energy from this Pokémon, and this attack does 160 damage to 1 of your opponent's Pokémon V or Pokémon-GX. (Don't apply Weakness and Resistance for Benched Pok��mon.)"
         }
       ],
       "weaknesses": [
@@ -976705,7 +976705,7 @@
       ],
       "evolvesFrom": "Kirlia",
       "rules": [
-        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+        "Pokémon ex rule: When your Pok��mon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
         {
@@ -1147390,7 +1147390,7 @@
       "weaknesses": [
         {
           "type": "Lightning",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-29T15:20:58.818Z",
+  "lastUpdated": "2026-11-30T18:49:42.292Z",
   "totalSets": 177,
   "totalCards": 20776
 }

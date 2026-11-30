@@ -60388,7 +60388,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "90",
-          "text": "If the Defending Pok��mon is not Asleep, this attack does nothing."
+          "text": "If the Defending Pokémon is not Asleep, this attack does nothing."
         }
       ],
       "weaknesses": [
@@ -180056,7 +180056,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
         },
         {
           "name": "Tailspin Piledriver",
