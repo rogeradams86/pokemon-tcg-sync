@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -340381,7 +340381,7 @@
     {
       "id": "bw3-75",
       "name": "Pawniard",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic"
       ],
@@ -423665,7 +423665,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
         },
         {
           "name": "Tailspin Piledriver",
@@ -739296,7 +739296,7 @@
           ],
           "convertedEnergyCost": 3,
           "damage": "",
-          "text": "Discard all Energy from this Pokémon, and this attack does 160 damage to 1 of your opponent's Pokémon V or Pokémon-GX. (Don't apply Weakness and Resistance for Benched Pok��mon.)"
+          "text": "Discard all Energy from this Pokémon, and this attack does 160 damage to 1 of your opponent's Pokémon V or Pokémon-GX. (Don't apply Weakness and Resistance for Benched Pokémon.)"
         }
       ],
       "weaknesses": [
@@ -961722,7 +961722,7 @@
       ],
       "evolvesFrom": "Snorunt",
       "rules": [
-        "Tera: As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's).",
+        "Tera: As long as this Pok��mon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's).",
         "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
@@ -976705,7 +976705,7 @@
       ],
       "evolvesFrom": "Kirlia",
       "rules": [
-        "Pokémon ex rule: When your Pok��mon ex is Knocked Out, your opponent takes 2 Prize cards."
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
         {
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-30T18:49:42.292Z",
+  "lastUpdated": "2026-12-02T01:48:11.116Z",
   "totalSets": 177,
   "totalCards": 20776
 }
