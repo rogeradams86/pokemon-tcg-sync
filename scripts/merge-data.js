@@ -176,6 +176,14 @@ function main() {
     return withPrice;
   });
 
+  // Drop leftovers from an earlier run. The daily job used to `git add data/`,
+  // so chunks that this pass no longer writes stayed in the tree forever.
+  for (const entry of fs.readdirSync(DATA_DIR)) {
+    if (/^tcg-cards-chunk-\d+\.json$/.test(entry)) {
+      fs.unlinkSync(path.join(DATA_DIR, entry));
+    }
+  }
+
   // Write chunks
   const chunks = chunkArray(merged, CHUNK_SIZE);
   const chunkNames = [];
