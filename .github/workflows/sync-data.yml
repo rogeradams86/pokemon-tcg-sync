@@ -21,7 +21,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
+          persist-credentials: false
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -71,7 +72,9 @@ jobs:
               process.exit(1);
             }
             fs.writeFileSync('data/cards-all.json', JSON.stringify(arr,null,2));
-            console.log('cards-all.json size:', arr.length);
+            const sets = Array.isArray(raw.sets) ? raw.sets : [];
+            fs.writeFileSync('data/card-sets.json', JSON.stringify(sets,null,2));
+            console.log('cards-all.json size:', arr.length, 'sets:', sets.length);
           "
 
       # --------------------------
@@ -123,26 +126,50 @@ jobs:
             fs.writeFileSync('data/summary.json', JSON.stringify(summary,null,2));
           "
 
-      - name: Commit & push updated data
+      # One rolling release. Deleting the previous tag is not a branch force-push
+      # and does not rewrite commits. See DATA.md.
+      - name: Publish data as a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DATA_RELEASE_TAG: tcg-data
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          set -euo pipefail
+          node scripts/prepare-release.js
 
-          git add data/
-
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "Daily TCG data update - $(date -u +%Y-%m-%d)"
-            git push
+          if gh release view tcg-data >/dev/null 2>&1; then
+            gh release delete tcg-data --yes --cleanup-tag
           fi
+          if gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/tcg-data" >/dev/null 2>&1; then
+            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/tags/tcg-data"
+          fi
+
+          notes="$(mktemp)"
+          node -e "
+            const fs = require('fs');
+            const repo = process.env.GITHUB_REPOSITORY;
+            fs.writeFileSync(process.argv[1], [
+              'Daily Pokémon TCG dump. These files are release assets, not files in the git tree.',
+              '',
+              'Manifest:',
+              'https://github.com/' + repo + '/releases/download/tcg-data/manifest.json',
+              '',
+              'Replacing this release deletes the previous tcg-data tag. Commit history is not rewritten.',
+              ''
+            ].join('\n'));
+          " "$notes"
+
+          gh release create tcg-data \
+            --target "${GITHUB_SHA}" \
+            --latest \
+            --title "TCG data $(date -u +%Y-%m-%d)" \
+            --notes-file "$notes" \
+            data/*.json
 
       - name: Upload artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: data-${{ github.run_number }}
-          path: |
-            data/**
-            summary.json
+          path: data/*.json
           retention-days: 7
