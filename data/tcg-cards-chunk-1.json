@@ -130372,7 +130372,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -270000,7 +270000,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "",
-          "text": "Move 2 damage counters from Jynx to the Defending Pokémon. If Smoochum is anywhere under Jynx, move 4 damage counters instead."
+          "text": "Move 2 damage counters from Jynx to the Defending Pok��mon. If Smoochum is anywhere under Jynx, move 4 damage counters instead."
         }
       ],
       "weaknesses": [
