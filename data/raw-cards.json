@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -220666,7 +220666,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "",
-          "text": "Move 2 damage counters from Jynx to the Defending Pok��mon. If Smoochum is anywhere under Jynx, move 4 damage counters instead."
+          "text": "Move 2 damage counters from Jynx to the Defending Pokémon. If Smoochum is anywhere under Jynx, move 4 damage counters instead."
         }
       ],
       "weaknesses": [
@@ -459926,7 +459926,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "You may have your opponent switch his or her Active Pokémon with 1 of his or her Benched Pokémon."
+          "text": "You may have your opponent switch his or her Active Pok��mon with 1 of his or her Benched Pokémon."
         },
         {
           "name": "Piercing Prizes",
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T17:57:19.466Z",
+  "lastUpdated": "2026-12-09T20:20:23.465Z",
   "totalSets": 177,
   "totalCards": 20776
 }
