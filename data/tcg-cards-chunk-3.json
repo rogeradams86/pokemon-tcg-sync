@@ -230908,7 +230908,7 @@
       "name": "Rocky Helmet",
       "supertype": "Trainer",
       "subtypes": [
-        "Pokémon Tool"
+        "Pok��mon Tool"
       ],
       "rules": [
         "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached.",

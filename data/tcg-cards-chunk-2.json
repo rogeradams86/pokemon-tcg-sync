@@ -52930,7 +52930,7 @@
       "abilities": [
         {
           "name": "Fight Song",
-          "text": "Your Dragon Pokémon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
+          "text": "Your Dragon Pok��mon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
           "type": "Ability"
         }
       ],
@@ -77792,7 +77792,7 @@
     {
       "id": "bw3-75",
       "name": "Pawniard",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic"
       ],
@@ -224897,7 +224897,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "You may have your opponent switch his or her Active Pok��mon with 1 of his or her Benched Pokémon."
+          "text": "You may have your opponent switch his or her Active Pokémon with 1 of his or her Benched Pokémon."
         },
         {
           "name": "Piercing Prizes",

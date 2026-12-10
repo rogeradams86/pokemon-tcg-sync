@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -145383,7 +145383,7 @@
         {
           "name": "Sunbeam",
           "text": "The maximum HP for each Lunatone you have in play is now 80.",
-          "type": "Poké-Body"
+          "type": "Pok��-Body"
         }
       ],
       "attacks": [
@@ -320108,7 +320108,7 @@
       "abilities": [
         {
           "name": "Fight Song",
-          "text": "Your Dragon Pokémon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
+          "text": "Your Dragon Pok��mon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
           "type": "Ability"
         }
       ],
@@ -340381,7 +340381,7 @@
     {
       "id": "bw3-75",
       "name": "Pawniard",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic"
       ],
@@ -459926,7 +459926,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "You may have your opponent switch his or her Active Pok��mon with 1 of his or her Benched Pokémon."
+          "text": "You may have your opponent switch his or her Active Pokémon with 1 of his or her Benched Pokémon."
         },
         {
           "name": "Piercing Prizes",
@@ -745699,7 +745699,7 @@
       "name": "Rocky Helmet",
       "supertype": "Trainer",
       "subtypes": [
-        "Pokémon Tool"
+        "Pok��mon Tool"
       ],
       "rules": [
         "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached.",
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-09T20:20:23.465Z",
+  "lastUpdated": "2026-12-10T22:15:40.948Z",
   "totalSets": 177,
   "totalCards": 20776
 }
