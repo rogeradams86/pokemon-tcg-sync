@@ -163079,7 +163079,7 @@
       "weaknesses": [
         {
           "type": "Metal",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -230908,7 +230908,7 @@
       "name": "Rocky Helmet",
       "supertype": "Trainer",
       "subtypes": [
-        "Pok��mon Tool"
+        "Pokémon Tool"
       ],
       "rules": [
         "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached.",
@@ -246480,7 +246480,7 @@
       "abilities": [
         {
           "name": "Watch Over",
-          "text": "Once during your turn, you may heal 20 damage from your Active Pokémon.",
+          "text": "Once during your turn, you may heal 20 damage from your Active Pok��mon.",
           "type": "Ability"
         }
       ],

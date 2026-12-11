@@ -130372,7 +130372,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -176660,7 +176660,7 @@
         {
           "name": "Sunbeam",
           "text": "The maximum HP for each Lunatone you have in play is now 80.",
-          "type": "Pok��-Body"
+          "type": "Poké-Body"
         }
       ],
       "attacks": [

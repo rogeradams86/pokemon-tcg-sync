@@ -104709,7 +104709,7 @@
     "weaknesses": [
       {
         "type": "Fire",
-        "value": "×2"
+        "value": "��2"
       }
     ],
     "retreatCost": [
@@ -142248,7 +142248,7 @@
       {
         "name": "Sunbeam",
         "text": "The maximum HP for each Lunatone you have in play is now 80.",
-        "type": "Pok��-Body"
+        "type": "Poké-Body"
       }
     ],
     "attacks": [
@@ -316973,7 +316973,7 @@
     "abilities": [
       {
         "name": "Fight Song",
-        "text": "Your Dragon Pok��mon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
+        "text": "Your Dragon Pokémon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance).",
         "type": "Ability"
       }
     ],
@@ -337246,7 +337246,7 @@
   {
     "id": "bw3-75",
     "name": "Pawniard",
-    "supertype": "Pokémon",
+    "supertype": "Pok��mon",
     "subtypes": [
       "Basic"
     ],
@@ -687449,7 +687449,7 @@
     "weaknesses": [
       {
         "type": "Metal",
-        "value": "×2"
+        "value": "��2"
       }
     ],
     "retreatCost": [
@@ -742564,7 +742564,7 @@
     "name": "Rocky Helmet",
     "supertype": "Trainer",
     "subtypes": [
-      "Pok��mon Tool"
+      "Pokémon Tool"
     ],
     "rules": [
       "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached.",
@@ -755133,7 +755133,7 @@
     "abilities": [
       {
         "name": "Watch Over",
-        "text": "Once during your turn, you may heal 20 damage from your Active Pokémon.",
+        "text": "Once during your turn, you may heal 20 damage from your Active Pok��mon.",
         "type": "Ability"
       }
     ],
@@ -890754,7 +890754,7 @@
       "Colorless"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      "Pok��mon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
     ],
     "abilities": [
       {
@@ -901992,7 +901992,7 @@
     ],
     "rules": [
       "The Fighting Pokémon this card is attached to takes 30 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance).",
-      "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached."
+      "Attach a Pok��mon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached."
     ],
     "number": "192",
     "artist": "Toyste Beach",
@@ -1095358,7 +1095358,7 @@
   {
     "id": "me2-73",
     "name": "Togedemaru",
-    "supertype": "Pokémon",
+    "supertype": "Pok��mon",
     "subtypes": [
       "Basic"
     ],
