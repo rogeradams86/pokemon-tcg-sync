@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -340381,7 +340381,7 @@
     {
       "id": "bw3-75",
       "name": "Pawniard",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic"
       ],
@@ -690584,7 +690584,7 @@
       "weaknesses": [
         {
           "type": "Metal",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -758268,7 +758268,7 @@
       "abilities": [
         {
           "name": "Watch Over",
-          "text": "Once during your turn, you may heal 20 damage from your Active Pok��mon.",
+          "text": "Once during your turn, you may heal 20 damage from your Active Pokémon.",
           "type": "Ability"
         }
       ],
@@ -893889,7 +893889,7 @@
         "Colorless"
       ],
       "rules": [
-        "Pok��mon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
         {
@@ -905127,7 +905127,7 @@
       ],
       "rules": [
         "The Fighting Pokémon this card is attached to takes 30 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance).",
-        "Attach a Pok��mon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached."
+        "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached."
       ],
       "number": "192",
       "artist": "Toyste Beach",
@@ -923786,7 +923786,7 @@
         "Fighting"
       ],
       "rules": [
-        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+        "Pokémon ex rule: When your Pok��mon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
         {
@@ -1098493,7 +1098493,7 @@
     {
       "id": "me2-73",
       "name": "Togedemaru",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic"
       ],
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T23:07:00.410Z",
+  "lastUpdated": "2026-12-12T21:53:00.472Z",
   "totalSets": 177,
   "totalCards": 20776
 }

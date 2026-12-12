@@ -163079,7 +163079,7 @@
       "weaknesses": [
         {
           "type": "Metal",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -246480,7 +246480,7 @@
       "abilities": [
         {
           "name": "Watch Over",
-          "text": "Once during your turn, you may heal 20 damage from your Active Pok��mon.",
+          "text": "Once during your turn, you may heal 20 damage from your Active Pokémon.",
           "type": "Ability"
         }
       ],
