@@ -95751,7 +95751,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "10",
-          "text": "This attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
+          "text": "This attack does 10 damage to each of your opponent's Benched Pok��mon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
         },
         {
           "name": "Iron Smash",
@@ -130372,7 +130372,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
