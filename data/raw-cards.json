@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
@@ -141319,7 +141319,7 @@
       ],
       "rules": [
         "You may use this card only if you have more Prize cards left than your opponent.",
-        "Move 1 Energy card attached to the Defending Pokémon to another of your opponent's Pokémon. Or, switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. Your opponent chooses the Defending Pokémon to switch."
+        "Move 1 Energy card attached to the Defending Pokémon to another of your opponent's Pokémon. Or, switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. Your opponent chooses the Defending Pok��mon to switch."
       ],
       "number": "85",
       "artist": "Katsura Tabata",
@@ -287519,7 +287519,7 @@
     {
       "id": "ru1-16",
       "name": "Bibarel",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Stage 1"
       ],
@@ -423665,7 +423665,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
         },
         {
           "name": "Tailspin Piledriver",
@@ -609734,7 +609734,7 @@
       "weaknesses": [
         {
           "type": "Lightning",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "resistances": [
@@ -887818,7 +887818,7 @@
       "abilities": [
         {
           "name": "Hyper Blower",
-          "text": "Once during your turn, if this Pokémon is on your Bench, you may switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.) If you do, discard this Pokémon and all attached cards.",
+          "text": "Once during your turn, if this Pokémon is on your Bench, you may switch out your opponent's Active Pok��mon to the Bench. (Your opponent chooses the new Active Pokémon.) If you do, discard this Pokémon and all attached cards.",
           "type": "Ability"
         }
       ],
@@ -907879,7 +907879,7 @@
         {
           "type": "Ability",
           "name": "Psychic Embrace",
-          "text": "As often as you like during your turn, you may attach a Basic Psychic Energy card from your discard pile to 1 of your Psychic Pok��mon. If you attached Energy to a Pokémon in this way, put 2 damage counters on that Pokémon. You can't use this Ability on a Pokémon that would be Knocked Out."
+          "text": "As often as you like during your turn, you may attach a Basic Psychic Energy card from your discard pile to 1 of your Psychic Pokémon. If you attached Energy to a Pokémon in this way, put 2 damage counters on that Pokémon. You can't use this Ability on a Pokémon that would be Knocked Out."
         }
       ],
       "attacks": [
@@ -923110,7 +923110,7 @@
     {
       "id": "sv2-261",
       "name": "Chien-Pao ex",
-      "supertype": "Pokémon",
+      "supertype": "Pok��mon",
       "subtypes": [
         "Basic",
         "ex"
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T16:56:03.163Z",
+  "lastUpdated": "2026-12-17T12:42:53.400Z",
   "totalSets": 177,
   "totalCards": 20776
 }
