@@ -63177,7 +63177,7 @@
       "abilities": [
         {
           "name": "Hyper Blower",
-          "text": "Once during your turn, if this Pokémon is on your Bench, you may switch out your opponent's Active Pok��mon to the Bench. (Your opponent chooses the new Active Pokémon.) If you do, discard this Pokémon and all attached cards.",
+          "text": "Once during your turn, if this Pokémon is on your Bench, you may switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.) If you do, discard this Pokémon and all attached cards.",
           "type": "Ability"
         }
       ],
@@ -106815,7 +106815,7 @@
     {
       "id": "sv2-261",
       "name": "Chien-Pao ex",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic",
         "ex"
