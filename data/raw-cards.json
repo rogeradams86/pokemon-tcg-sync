@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -170507,7 +170507,7 @@
           ],
           "convertedEnergyCost": 1,
           "damage": "",
-          "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pok��mon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
         },
         {
           "name": "Burning Sensation",
@@ -423665,7 +423665,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "30",
-          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
+          "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
         },
         {
           "name": "Tailspin Piledriver",
@@ -477277,7 +477277,7 @@
     {
       "id": "xy9-26",
       "name": "Gyarados-EX",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Basic",
         "EX"
@@ -542340,7 +542340,7 @@
           ],
           "convertedEnergyCost": 3,
           "damage": "",
-          "text": "Your opponent's Active Pokémon is now Poisoned. Put 10 damage counters instead of 1 on that Pokémon between turns."
+          "text": "Your opponent's Active Pok��mon is now Poisoned. Put 10 damage counters instead of 1 on that Pokémon between turns."
         },
         {
           "name": "Total Shelter-GX",
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-18T12:19:56.504Z",
+  "lastUpdated": "2026-12-19T11:45:00.555Z",
   "totalSets": 177,
   "totalCards": 20776
 }
