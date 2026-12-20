@@ -167372,7 +167372,7 @@
         ],
         "convertedEnergyCost": 1,
         "damage": "",
-        "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pok��mon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
       },
       {
         "name": "Burning Sensation",
@@ -539205,7 +539205,7 @@
         ],
         "convertedEnergyCost": 3,
         "damage": "",
-        "text": "Your opponent's Active Pok��mon is now Poisoned. Put 10 damage counters instead of 1 on that Pokémon between turns."
+        "text": "Your opponent's Active Pokémon is now Poisoned. Put 10 damage counters instead of 1 on that Pokémon between turns."
       },
       {
         "name": "Total Shelter-GX",
