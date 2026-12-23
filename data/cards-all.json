@@ -337246,7 +337246,7 @@
   {
     "id": "bw3-75",
     "name": "Pawniard",
-    "supertype": "Pokémon",
+    "supertype": "Pok��mon",
     "subtypes": [
       "Basic"
     ],
@@ -999537,7 +999537,7 @@
     "abilities": [
       {
         "name": "Seasoned Skill",
-        "text": "Blood Moon used by this Pok��mon costs Colorless less for each Prize card your opponent has taken.",
+        "text": "Blood Moon used by this Pokémon costs Colorless less for each Prize card your opponent has taken.",
         "type": "Ability"
       }
     ],
@@ -1125557,7 +1125557,7 @@
         ],
         "convertedEnergyCost": 1,
         "damage": "",
-        "text": "Heal 30 damage from each Pokémon (both yours and your opponent's)."
+        "text": "Heal 30 damage from each Pok��mon (both yours and your opponent's)."
       },
       {
         "name": "Eternity Bloom",
