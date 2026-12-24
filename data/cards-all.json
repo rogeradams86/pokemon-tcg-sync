@@ -231270,7 +231270,7 @@
     "weaknesses": [
       {
         "type": "Water",
-        "value": "×2"
+        "value": "��2"
       }
     ],
     "resistances": [
@@ -337246,7 +337246,7 @@
   {
     "id": "bw3-75",
     "name": "Pawniard",
-    "supertype": "Pok��mon",
+    "supertype": "Pokémon",
     "subtypes": [
       "Basic"
     ],
@@ -890754,7 +890754,7 @@
       "Colorless"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      "Pok��mon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
     ],
     "abilities": [
       {
@@ -1125557,7 +1125557,7 @@
         ],
         "convertedEnergyCost": 1,
         "damage": "",
-        "text": "Heal 30 damage from each Pok��mon (both yours and your opponent's)."
+        "text": "Heal 30 damage from each Pokémon (both yours and your opponent's)."
       },
       {
         "name": "Eternity Bloom",
