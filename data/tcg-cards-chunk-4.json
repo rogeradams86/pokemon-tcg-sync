@@ -70574,7 +70574,7 @@
         "Colorless"
       ],
       "rules": [
-        "Pok��mon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
       ],
       "abilities": [
         {
@@ -279930,7 +279930,7 @@
     {
       "id": "sv10-231",
       "name": "Team Rocket's Mewtwo ex",
-      "supertype": "Pokémon",
+      "supertype": "Pok��mon",
       "subtypes": [
         "Basic",
         "ex"
