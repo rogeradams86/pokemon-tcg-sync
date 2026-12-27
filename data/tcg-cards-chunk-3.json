@@ -99005,7 +99005,7 @@
       "rules": [
         "This card can only be attached to Evolution Pokémon. If this card is attached to 1 of your Pokémon, discard it at the end of the turn.",
         "This card provides ColorlessColorlessColorless Energy only while it is attached to an Evolution Pokémon.",
-        "If this card is attached to anything other than an Evolution Pok��mon, discard this card."
+        "If this card is attached to anything other than an Evolution Pokémon, discard this card."
       ],
       "number": "234",
       "rarity": "Rare Secret",
@@ -145119,7 +145119,7 @@
           ],
           "convertedEnergyCost": 1,
           "damage": "",
-          "text": "Your opponent's Active Pokémon is now Asleep. If this Pok��mon has at least 4 extra Energy attached to it (in addition to this attack's cost), this attack does 200 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+          "text": "Your opponent's Active Pokémon is now Asleep. If this Pokémon has at least 4 extra Energy attached to it (in addition to this attack's cost), this attack does 200 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
         }
       ],
       "weaknesses": [
