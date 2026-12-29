@@ -76783,7 +76783,7 @@
         ],
         "convertedEnergyCost": 2,
         "damage": "10",
-        "text": "This attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
+        "text": "This attack does 10 damage to each of your opponent's Benched Pok��mon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
       },
       {
         "name": "Iron Smash",
@@ -138184,7 +138184,7 @@
     ],
     "rules": [
       "You may use this card only if you have more Prize cards left than your opponent.",
-      "Move 1 Energy card attached to the Defending Pokémon to another of your opponent's Pokémon. Or, switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. Your opponent chooses the Defending Pok��mon to switch."
+      "Move 1 Energy card attached to the Defending Pokémon to another of your opponent's Pokémon. Or, switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. Your opponent chooses the Defending Pokémon to switch."
     ],
     "number": "85",
     "artist": "Katsura Tabata",
@@ -329948,7 +329948,7 @@
   {
     "id": "bw2-48",
     "name": "Gothitelle",
-    "supertype": "Pokémon",
+    "supertype": "Pok��mon",
     "subtypes": [
       "Stage 2"
     ],
@@ -420530,7 +420530,7 @@
         ],
         "convertedEnergyCost": 2,
         "damage": "30",
-        "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pok��mon."
+        "text": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
       },
       {
         "name": "Tailspin Piledriver",
