@@ -79918,7 +79918,7 @@
           ],
           "convertedEnergyCost": 2,
           "damage": "10",
-          "text": "This attack does 10 damage to each of your opponent's Benched Pok��mon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
+          "text": "This attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.) Then, flip a coin. If tails, this attack can't be used during your next turn."
         },
         {
           "name": "Iron Smash",
@@ -107844,7 +107844,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -144636,7 +144636,7 @@
       "weaknesses": [
         {
           "type": "Lightning",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "retreatCost": [
@@ -333083,7 +333083,7 @@
     {
       "id": "bw2-48",
       "name": "Gothitelle",
-      "supertype": "Pok��mon",
+      "supertype": "Pokémon",
       "subtypes": [
         "Stage 2"
       ],
@@ -1153212,7 +1153212,7 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-29T14:48:05.895Z",
+  "lastUpdated": "2026-12-30T13:56:07.321Z",
   "totalSets": 177,
   "totalCards": 20776
 }
