@@ -105050,7 +105050,7 @@
       "abilities": [
         {
           "name": "Secret Territory",
-          "text": "If you have Mesprit and Azelf in play, apply Weakness for each Pokémon (both yours and your opponent's) as ��4 instead.",
+          "text": "If you have Mesprit and Azelf in play, apply Weakness for each Pokémon (both yours and your opponent's) as ×4 instead.",
           "type": "Ability"
         }
       ],
@@ -289908,7 +289908,7 @@
       "weaknesses": [
         {
           "type": "Lightning",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "retreatCost": [
