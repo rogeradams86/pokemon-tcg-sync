@@ -147792,7 +147792,7 @@
   {
     "id": "ex9-38",
     "name": "Ninetales",
-    "supertype": "Pokémon",
+    "supertype": "Pok��mon",
     "subtypes": [
       "Stage 1"
     ],
@@ -196586,7 +196586,7 @@
     "weaknesses": [
       {
         "type": "Fire",
-        "value": "×2"
+        "value": "��2"
       }
     ],
     "resistances": [
@@ -231270,7 +231270,7 @@
     "weaknesses": [
       {
         "type": "Water",
-        "value": "��2"
+        "value": "×2"
       }
     ],
     "resistances": [
@@ -462851,7 +462851,7 @@
     ],
     "evolvesFrom": "Rayquaza-EX",
     "rules": [
-      "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+      "Mega Evolution rule: When 1 of your Pok��mon becomes a Mega Evolution Pokémon, your turn ends.",
       "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
     ],
     "ancientTrait": {

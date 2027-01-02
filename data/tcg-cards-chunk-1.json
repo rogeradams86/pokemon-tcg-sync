@@ -183491,7 +183491,7 @@
     {
       "id": "ex9-38",
       "name": "Ninetales",
-      "supertype": "Pokémon",
+      "supertype": "Pok��mon",
       "subtypes": [
         "Stage 1"
       ],
@@ -244245,7 +244245,7 @@
       "weaknesses": [
         {
           "type": "Fire",
-          "value": "×2"
+          "value": "��2"
         }
       ],
       "resistances": [
@@ -286794,7 +286794,7 @@
       "weaknesses": [
         {
           "type": "Water",
-          "value": "��2"
+          "value": "×2"
         }
       ],
       "resistances": [
